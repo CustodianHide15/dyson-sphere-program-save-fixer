@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://custodianhide15.github.io/dyson-sphere-program-save-fixer/sitemap.xml
